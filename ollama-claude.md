@@ -1,4 +1,4 @@
-# Ditch the ₹20/month Bill: Run Claude Code FREE on Your Laptop! 🚀
+# Ditch the ₹20/month Bill: Run Claude Code FREE on Your Laptop! 
 
 **The easy & fun way to get powerful local AI coding — 100% Free, Private & Unlimited**
 

@@ -1,14 +1,11 @@
-# Ditch the ₹20/month Bill: Run Claude Code FREE on Your Laptop! 
+# Ditch the ₹20/month Bill: Run Claude Code FREE on Your Laptop! 🚀
 
 **The easy & fun way to get powerful local AI coding — 100% Free, Private & Unlimited**
 
-Hey there! 👋  
 
-Thanks for commenting **"Claude"** on my Instagram reel!  
+You want a real **Claude Code**-like experience (smart coding, projects, artifacts-style workflow) without paying Anthropic every month.  
 
-You want a Claude Code-like experience (smart coding, projects, artifacts) without paying Anthropic every month.  
-
-Good news — You can now run a **super powerful local setup** using **Ollama** + strong open-source models that feels surprisingly close to Claude.
+Good news — You can now run a **super powerful local setup** using **Ollama** + strong models that feel surprisingly close (and sometimes better) than paid Claude.
 
 No subscription.  
 No data leaving your laptop.  
@@ -41,21 +38,22 @@ ollama --version
 
 ---
 
-### Step 2: Download a Powerful Coding Model
+### Step 2: Download Powerful Coding Models
 
 Run one of these commands in your terminal:
 
 #### Recommended Models (April 2026)
 
 ```bash
-# Best overall for coding (Recommended if you have 24GB+ RAM / strong laptop)
+# Best overall for coding & agentic tasks (Highly Recommended)
 ollama pull qwen2.5-coder:32b
+
+# 🔥 New Star: MiniMax M2.5 – Excellent for coding, reasoning & Claude-like workflows
+# Use the cloud variant for free access (as of now):
+ollama pull minimax-m2.5:cloud
 
 # Great balance of speed + quality (Good for 16GB–24GB RAM)
 ollama pull qwen2.5-coder:14b
-
-# Faster option for lighter laptops
-ollama pull qwen2.5-coder:7b
 ```
 
 **Quick Test After Download:**
@@ -66,36 +64,56 @@ ollama run qwen2.5-coder:32b
 
 Type a test prompt like:  
 `"Write a Python function to calculate factorial"`  
-and hit Enter. If it gives you clean code, you're all set! 🎉
+and hit Enter. If it gives clean code, you're ready! 🎉
+
+**Note:** MiniMax M2.5 is currently one of the fastest-improving models for coding and agentic work. It performs exceptionally well when paired with Claude-style interfaces.
 
 ---
 
-### Step 3: Get the Claude Code-like Experience
+### Step 3: Get the Real Claude Code Experience with Ollama
 
-#### Easiest & Most Recommended: **Continue.dev** (Inside VS Code)
+Ollama makes it incredibly easy to use the **actual Claude Code** interface with your local or cloud models.
 
-1. Download **Visual Studio Code**: [https://code.visualstudio.com](https://code.visualstudio.com)
-2. Open VS Code → Go to Extensions (Ctrl+Shift+X)
-3. Search and install **Continue**
-4. Configure Continue to use your Ollama model (it’s very straightforward)
-5. Now you get AI chat, code suggestions, and multi-file editing — just like a local Claude Code!
+#### Easiest Way: Launch Claude Code Directly
 
-#### Other Strong Options:
-- **Aider** — Powerful terminal-based coding agent (great for big changes)
-- **Cline** — Excellent agentic workflows (formerly Claude Dev style)
-- **Open WebUI** — Nice browser interface for chatting with your models
+After pulling your model, use this magic command:
+
+```bash
+# For Qwen or other local models
+ollama launch claude --model qwen2.5-coder:32b
+
+# For MiniMax M2.5 (highly recommended)
+ollama launch claude --model minimax-m2.5:cloud
+```
+
+This command:
+- Launches the official **Claude Code** interface
+- Connects it automatically to your Ollama model
+- Gives you the familiar Claude coding workflow (projects, multi-file context, artifacts-like behavior)
+
+Just navigate to your project folder and run the command above — it feels very close to the real paid version!
+
+**You can also use other Claude-compatible tools** like:
+- Codex
+- OpenCode
+- OpenClaw
+
+Example:
+```bash
+ollama launch opencode --model minimax-m2.5:cloud
+```
 
 ---
 
 ### Step 4: Start Building Like a Pro
 
-Try these example prompts:
+Try these example prompts inside Claude Code:
 
 - "Build a simple Todo app using React and Tailwind CSS"
 - "Debug why my login API is not working"
 - "Create a clean full-stack notes application with Node.js"
 
-**Pro Tip – Use this system prompt for better results:**
+**Pro Tip – Use this system prompt for even better results:**
 
 ```markdown
 You are an expert full-stack developer. Think step-by-step, write clean and well-commented code, and always explain your reasoning clearly.
@@ -105,32 +123,36 @@ You are an expert full-stack developer. Think step-by-step, write clean and well
 
 ### Bonus Tips
 
-- **Speed Boost**: Ollama uses your GPU automatically if available (NVIDIA, AMD, or Apple Silicon).
-- **Update Models**: Run `ollama pull qwen2.5-coder:32b` again anytime to get improvements.
-- **Smaller Models**: If your laptop feels slow, start with the 7B or 14B version.
-- **Privacy Win**: Everything runs locally — perfect for personal or client projects.
+- **MiniMax M2.5** shines especially with `ollama launch claude` — many people say it gives a very Claude-like feel.
+- **Speed Boost**: Ollama uses your GPU automatically if available.
+- **Update Models**: Run `ollama pull <model-name>` again to get the latest improvements.
+- **If it's slow**: Start with the 14B version or close other heavy apps.
 
 ---
 
 ### Troubleshooting
 
 **Model is slow?**  
-→ Close other heavy programs or try a smaller model (7B/14B).
+→ Try a smaller model (14B) or use MiniMax M2.5:cloud variant.
 
-**Download is stuck?**  
+**Download stuck?**  
 → Check your internet and run the command again.
 
 **Need more help?**  
-Drop a comment on Instagram or open an issue here — I’m happy to guide you!
+Reply on Instagram or open an issue here — I’ll guide you personally!
 
 ---
 
 ### Final Words
 
-You just unlocked **unlimited AI coding power** on your own laptop — completely free!  
+You just unlocked **unlimited AI coding power** with a real Claude Code interface — completely free!  
 
-Go build something awesome. When you create cool projects with this setup, tag me on Instagram or comment here. I’d love to see what you make! 💪
+MiniMax M2.5 + Ollama’s `launch claude` is currently one of the best free combinations available.
+
+Go build something awesome. When you create cool projects, tag me on Instagram or comment here. I’d love to see what you make! 💪
 
 Made with ❤️ for everyone who wants to code smarter without monthly bills.
 
 **— Sadeed Ameen**
+
+ots placeholders, a Table of Contents, or tweak any part further? Just say!

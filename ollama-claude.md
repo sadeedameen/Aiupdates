@@ -154,5 +154,3 @@ Go build something awesome. When you create cool projects, tag me on Instagram o
 Made with ❤️ for everyone who wants to code smarter without monthly bills.
 
 **— Sadeed Ameen**
-
-ots placeholders, a Table of Contents, or tweak any part further? Just say!
